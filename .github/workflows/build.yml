@@ -34,10 +34,10 @@ jobs:
       - name: Apply App Icon and AdMob Test App ID
         run: |
           if [ -f "amazon-assets/icon-512.png" ]; then
+            rm -rf android/app/src/main/res/mipmap-anydpi-v26
             for dir in android/app/src/main/res/mipmap-*; do
               cp amazon-assets/icon-512.png "$dir/ic_launcher.png"
               cp amazon-assets/icon-512.png "$dir/ic_launcher_round.png"
-              cp amazon-assets/icon-512.png "$dir/ic_launcher_foreground.png" || true
             done
           fi
           MANIFEST="android/app/src/main/AndroidManifest.xml"

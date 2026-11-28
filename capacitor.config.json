@@ -1,0 +1,8 @@
+{
+  "appId": "com.himanahusingh72.arrowescape",
+  "appName": "Tap Away Arrows: Escape",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

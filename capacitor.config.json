@@ -1,0 +1,8 @@
+{
+  "appId": "com.himanahusingh72.taparrowquest",
+  "appName": "Tap Arrow: Escape Quest",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

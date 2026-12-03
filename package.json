@@ -1,0 +1,16 @@
+{
+  "name": "tap-arrow-escape-quest",
+  "version": "1.0.0",
+  "description": "Tap Arrow: Escape Quest - 300+ Logic & Earning Stages",
+  "scripts": {
+    "build": "echo Static web assets ready"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^6.0.0",
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
